@@ -118,6 +118,15 @@ if b>=55:
     print("Eligible");
 else:
     print("Not Eligible");
+
+#Online Shopping Offer
+a=2500
+b=True
+if a>=2000 and b:
+    print("Customer gets discount")
+else:
+    print("Premium Member")
+    
     
     
     
